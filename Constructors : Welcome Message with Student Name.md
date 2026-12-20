@@ -13,7 +13,16 @@ To write a Python program that creates a **Student** class with a **default cons
 ## 🧾 Program
 
 Add code here
+```
+import numpy as np
+array=np.array(eval(input()))
+print("og array\n",array)
+print("sorted array\n",np.sort(array,axis=0))
+```
 
 ## Output
+<img width="470" height="318" alt="image" src="https://github.com/user-attachments/assets/7297b74c-49d3-47e0-b4cf-97b1a25d6ecd" />
+
 
 ## Result
+Successfully wrote a NumPy program that sorts the elements in each column of a given 2D array in ascending order.

@@ -27,6 +27,27 @@ To write a Python program that uses multilevel inheritance to get and display a 
 
 ## Program
 Add code here
+```
+import pandas as pd
+import numpy as np
+
+exam_data = {
+    'name': ['Anastasia', 'Dima', 'Katherine', 'James', 'Emily'],
+    'score': [12.5, 9.0, 16.5, np.nan, 9.0],
+    'attempts': [1, 3, 2, 3, 2],
+    'qualify': ['yes', 'no', 'yes', 'no', 'no']
+}
+
+labels = ['a', 'b', 'c', 'd', 'e']
+
+df = pd.DataFrame(exam_data, index=labels)
+
+print(df)
+```
 
 ## Sample Output
+<img width="675" height="492" alt="image" src="https://github.com/user-attachments/assets/0c333f51-4bf1-4327-b918-ac77f95f653a" />
+
+## Result
+Successfully created and displayed a DataFrame using the Pandas library in Python from a given dictionary, and apply specific index labels to the rows.
 

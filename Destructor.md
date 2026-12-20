@@ -22,8 +22,20 @@ The program defines a class `Demo` with:
    - Delete the object using the `del` keyword.
 ## Program
 Add code Here
+```
+import numpy as np
+l1=eval(input())
+l2=eval(input())
+x=np.array(l1)
+y=np.array(l2)
+print(np.where(x>y))
+print(np.where(x == y))
+```
 
 ## 🧪 Output
+<img width="1133" height="241" alt="image" src="https://github.com/user-attachments/assets/53533951-55b1-45fa-a027-6c451a72c4be" />
+
 
 ## Result
+Successfully wrote a Python program using NumPy that finds the indices where elements in array x are greater than or equal to their corresponding elements in array y.
 
